@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio Vaidosa | Design de Sobrancelhas e Micropigmentação em Ribeirão Preto</title>
+<meta name="description" content="Studio Vaidosa em Ribeirão Preto: design de sobrancelhas, micropigmentação, unhas, cílios, depilação, escova e químicas. Espaço acolhedor e LGBTQ+ friendly. Agende seu horário!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        display: ['"Playfair Display"', 'serif'],
+        body: ['Poppins', 'sans-serif']
+      },
+      colors: {
+        rose: {
+          50: '#fff5f7',
+          100: '#ffe4ea',
+          200: '#fbc4d1',
+          300: '#f59bb1',
+          400: '#ec6f8f',
+          500: '#d94672',
+          600: '#b92f5b',
+          700: '#962449'
+        },
+        gold: {
+          300: '#e8cf9c',
+          400: '#d9b672',
+          500: '#c39a4f'
+        },
+        ink: '#2b1d24'
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Poppins', sans-serif; color: #2b1d24; }
+  .hero-overlay { background: linear-gradient(135deg, rgba(43,29,36,.82) 0%, rgba(150,36,73,.55) 100%); }
+  .card-hover { transition: transform .3s ease, box-shadow .3s ease; }
+  .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 40px -15px rgba(185,47,91,.3); }
+  @keyframes pulseRing { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,.6);} 70% { box-shadow: 0 0 0 18px rgba(37,211,102,0);} 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0);} }
+  .wa-pulse { animation: pulseRing 2s infinite; }
+  .fade-in { opacity: 0; transform: translateY(24px); transition: all .8s ease; }
+  .fade-in.visible { opacity: 1; transform: none; }
+</style>
+</head>
+<body class="bg-rose-50 antialiased">
+
+<!-- HEADER -->
+<header class="fixed top-0 inset-x-0 z-40 bg-white/85 backdrop-blur shadow-sm">
+  <div class="max-w-7xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#inicio" class="font-display text-2xl font-semibold text-rose-600">Studio <span class="text-gold-500">Vaidosa</span></a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <a href="#servicos" class="hover:text-rose-600 transition">Serviços</a>
+      <a href="#sobre" class="hover:text-rose-600 transition">Quem Somos</a>
+      <a href="#diferenciais" class="hover:text-rose-600 transition">Diferenciais</a>
+      <a href="#depoimentos" class="hover:text-rose-600 transition">Depoimentos</a>
+      <a href="#contato" class="hover:text-rose-600 transition">Contato</a>
+    </nav>
+    <a href="https://wa.me/5516994291921?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Studio%20Vaidosa." target="_blank" rel="noopener" class="hidden md:inline-block bg-rose-600 hover:bg-rose-700 text-white text-sm font-medium px-5 py-2.5 rounded-full shadow transition">Agendar Agora</a>
+    <button id="menuBtn" class="md:hidden p-2 text-rose-600" aria-label="Abrir menu">
+      <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-rose-100 px-5 py-4 space-y-3 text-sm font-medium">
+    <a href="#servicos" class="block">Serviços</a>
+    <a href="#sobre" class="block">Quem Somos</a>
+    <a href="#diferenciais" class="block">Diferenciais</a>
+    <a href="#depoimentos" class="block">Depoimentos</a>
+    <a href="#contato" class="block">Contato</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="inicio" class="relative min-h-screen flex items-center pt-16">
+  <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1920&q=80" alt="Mulher em atendimento de beleza em studio" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 hero-overlay"></div>
+  <div class="relative max-w-7xl mx-auto px-5 py-20">
+    <div class="max-w-2xl text-white">
+      <span class="inline-block bg-white/15 backdrop-blur px-4 py-1.5 rounded-full text-xs tracking-widest uppercase mb-6 border border-white/30">Ribeirão Preto • SP</span>
+      <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">Realce sua Beleza no Studio Vaidosa</h1>
+      <p class="mt-5 text-lg sm:text-xl text-gold-300 font-light">Design de Sobrancelhas, Micropigmentação e Muito Mais!</p>
+      <p class="mt-4 text-base sm:text-lg text-white/90">Agende seu horário agora e descubra uma nova você!</p>
+      <a href="https://wa.me/5516994291921?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Studio%20Vaidosa." target="_blank" rel="noopener" class="inline-block mt-8 bg-rose-500 hover:bg-rose-600 text-white font-semibold px-8 py-4 rounded-full shadow-xl shadow-rose-900/30 transition transform hover:scale-105">Agendar Agora</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos" class="py-20 sm:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-5">
+    <div class="text-center max-w-3xl mx-auto fade-in">
+      <span class="text-gold-500 tracking-widest text-xs uppercase font-semibold">Beleza completa</span>
+      <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 text-ink">Nossos Serviços</h2>
+      <div class="w-20 h-1 bg-gradient-to-r from-rose-400 to-gold-400 mx-auto mt-5 rounded-full"></div>
+      <p class="mt-6 text-gray-600 leading-relaxed">No Studio Vaidosa, oferecemos uma variedade de serviços para que você se sinta única e deslumbrante. Escolha o que mais combina com você:</p>
+    </div>
+
+    <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <article class="card-hover bg-rose-50 rounded-2xl overflow-hidden shadow-md fade-in">
+        <img src="https://images.unsplash.com/photo-1588510883457-4c1ed2d0b8b7?auto=format&fit=crop&w=800&q=80" alt="Design de sobrancelhas" loading="lazy" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h3 class="font-display text-xl font-semibold text-rose-600">Design de Sobrancelhas</h3>
+          <p class="mt-2 text-sm text-gray-600">Realce seu olhar com um design que valoriza seu rosto.</p>
+        </div>
+      </article>
+      <article class="card-hover bg-rose-50 rounded-2xl overflow-hidden shadow-md fade-in">
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="Micropigmentação" loading="lazy" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h3 class="font-display text-xl font-semibold text-rose-600">Micropigmentação</h3>
+          <p class="mt-2 text-sm text-gray-600">Agregue estilo e praticidade ao seu dia a dia.</p>
+        </div>
+      </article>
+      <article class="card-hover bg-rose-50 rounded-2xl overflow-hidden shadow-md fade-in">
+        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80" alt="Despinação" loading="lazy" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h3 class="font-display text-xl font-semibold text-rose-600">Despinação</h3>
+          <p class="mt-2 text-sm text-gray-600">Liberte-se da preocupação com pelos indesejados.</p>
+        </div>
+      </article>
+      <article class="card-hover bg-rose-50 rounded-2xl overflow-hidden shadow-md fade-in">
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80" alt="Unhas decoradas" loading="lazy" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h3 class="font-display text-xl font-semibold text-rose-600">Unhas</h3>
+          <p class="mt-2 text-sm text-gray-600">Deixe suas mãos ainda mais lindas com nossas técnicas especiais.</p>
+        </div>
+      </article>
+      <article class="card-hover bg-rose-50 rounded-2xl overflow-hidden shadow-md fade-in lg:col-span-1">
+        <img src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=800&q=80" alt="Extensão de cílios" loading="lazy" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h3 class="font-display text-xl font-semibold text-rose-600">Cílios</h3>
+          <p class="mt-2 text-sm text-gray-600">Dê volume e comprimento com nossas extensões.</p>
+        </div>
+      </article>
+      <article class="card-hover bg-rose-50 rounded-2xl overflow-hidden shadow-md fade-in">
+        <img src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&w=800&q=80" alt="Depilação" loading="lazy" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h3 class="font-display text-xl font-semibold text-rose-600">Depilação</h3>
+          <p class="mt-2 text-sm text-gray-600">Técnica precisa para uma pele suave e sedosa.</p>
+        </div>
+      </article>
+      <article class="card-hover bg-rose-50 rounded-2xl overflow-hidden shadow-md fade-in sm:col-span-2">
+        <div class="grid sm:grid-cols-2 h-full">
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=80" alt="Escova e químicas para cabelos" loading="lazy" class="h-48 sm:h-full w-full object-cover">
+          <div class="p-6 flex flex-col justify-center">
+            <h3 class="font-display text-xl font-semibold text-rose-600">Escova e Químicas</h3>
+            <p class="mt-2 text-sm text-gray-600">Para cabelos deslumbrantes e bem tratados.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre" class="py-20 sm:py-28 bg-rose-50">
+  <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-12 items-center">
+    <div class="relative fade-in">
+      <div class="absolute -top-4 -left-4 w-full h-full rounded-3xl bg-gradient-to-br from-rose-200 to-gold-300"></div>
+      <img src="https://images.unsplash.com/photo-1470259078422-826894b933aa?auto=format&fit=crop&w=1000&q=80" alt="Ambiente acolhedor do studio de beleza" loading="lazy" class="relative rounded-3xl shadow-2xl w-full h-[420px] sm:h-[500px] object-cover">
+    </div>
+    <div class="fade-in">
+      <span class="text-gold-500 tracking-widest text-xs uppercase font-semibold">Nossa essência</span>
+      <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 text-ink">Quem Somos</h2>
+      <div class="w-20 h-1 bg-gradient-to-r from-rose-400 to-gold-400 mt-5 rounded-full"></div>
+      <p class="mt-6 text-gray-700 leading-relaxed text-lg">O Studio Vaidosa é um ambiente acolhedor e seguro, onde você pode se sentir à vontade para expressar sua verdadeira essência. Nós somos LGBTQ+ friendly e um espaço seguro para todas as identidades. Com um time de profissionais apaixonados e altamente qualificados, estamos aqui para ajudar você a alcançar a sua melhor versão. Venha nos visitar em Ribeirão Preto!</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <span class="px-4 py-2 bg-white rounded-full shadow text-sm text-rose-600 font-medium">🏳️‍🌈 LGBTQ+ friendly</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow text-sm text-rose-600 font-medium">💖 Espaço seguro</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow text-sm text-rose-600 font-medium">✨ Profissionais qualificadas</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section id="diferenciais" class="py-20 sm:py-28 bg-ink text-white">
+  <div class="max-w-7xl mx-auto px-5">
+    <div class="text-center max-w-3xl mx-auto fade-in">
+      <span class="text-gold-400 tracking-widest text-xs uppercase font-semibold">Diferenciais</span>
+      <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mt-3">Por que Escolher o Studio Vaidosa?</h2>
+      <div class="w-20 h-1 bg-gradient-to-r from-rose-400 to-gold-400 mx-auto mt-5 rounded-full"></div>
+    </div>
+    <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-7 card-hover fade-in">
+        <div class="w-12 h-12 rounded-full bg-rose-500 flex items-center justify-center text-xl mb-4">💆‍♀️</div>
+        <h3 class="font-display text-xl font-semibold text-gold-300">Atenção Personalizada</h3>
+        <p class="mt-2 text-sm text-white/75">Cada cliente é único e merece um atendimento exclusivo.</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-7 card-hover fade-in">
+        <div class="w-12 h-12 rounded-full bg-rose-500 flex items-center justify-center text-xl mb-4">🛡️</div>
+        <h3 class="font-display text-xl font-semibold text-gold-300">Ambiente Seguro</h3>
+        <p class="mt-2 text-sm text-white/75">Um espaço acolhedor para todos.</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-7 card-hover fade-in">
+        <div class="w-12 h-12 rounded-full bg-rose-500 flex items-center justify-center text-xl mb-4">⚡</div>
+        <h3 class="font-display text-xl font-semibold text-gold-300">Tecnologia Avançada</h3>
+        <p class="mt-2 text-sm text-white/75">Utilizamos técnicas modernas de beleza para garantir resultados incríveis.</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-7 card-hover fade-in">
+        <div class="w-12 h-12 rounded-full bg-rose-500 flex items-center justify-center text-xl mb-4">💳</div>
+        <h3 class="font-display text-xl font-semibold text-gold-300">Facilidade de Pagamento</h3>
+        <p class="mt-2 text-sm text-white/75">Aceitamos cartões e pagamentos por aproximação (NFC) para sua comodidade.</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-7 card-hover fade-in sm:col-span-2 lg:col-span-2">
+        <div class="w-12 h-12 rounded-full bg-rose-500 flex items-center justify-center text-xl mb-4">📅</div>
+        <h3 class="font-display text-xl font-semibold text-gold-300">Agendamento Prático</h3>
+        <p class="mt-2 text-sm text-white/75">Recomendamos que você agende seu horário para um atendimento ainda mais especial.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos" class="py-20 sm:py-28 bg-white">
+  <div class="max-w-5xl mx-auto px-5">
+    <div class="text-center fade-in">
+      <span class="text-gold-500 tracking-widest text-xs uppercase font-semibold">Depoimentos</span>
+      <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mt-3 text-ink">O que Nossas Clientes Dizem</h2>
+      <div class="w-20 h-1 bg-gradient-to-r from-rose-400 to-gold-400 mx-auto mt-5 rounded-full"></div>
+    </div>
+    <div class="mt-14 grid md:grid-cols-2 gap-8">
+      <figure class="bg-rose-50 rounded-3xl p-8 shadow-lg relative fade-in">
+        <span class="absolute -top-5 left-8 text-7xl font-display text-rose-300 leading-none">“</span>
+        <div class="text-gold-500 mb-3 mt-4" aria-label="5 estrelas">★★★★★</div>
+        <blockquote class="text-gray-700 leading-relaxed italic">“Encontrei no Studio Vaidosa o atendimento que sempre procurei! As profissionais são incríveis e o ambiente é super acolhedor.”</blockquote>
+        <figcaption class="mt-5 flex items-center gap-3">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="Ana L." loading="lazy" class="w-12 h-12 rounded-full object-cover">
+          <span class="font-semibold text-rose-600">– Ana L.</span>
+        </figcaption>
+      </figure>
+      <figure class="bg-rose-50 rounded-3xl p-8 shadow-lg relative fade-in">
+        <span class="absolute -top-5 left-8 text-7xl font-display text-rose-300 leading-none">“</span>
+        <div class="text-gold-500 mb-3 mt-4" aria-label="5 estrelas">★★★★★</div>
+        <blockquote class="text-gray-700 leading-relaxed italic">“Fiz minha micropigmentação e não poderia estar mais satisfeita! Super recomendo!”</blockquote>
+        <figcaption class="mt-5 flex items-center gap-3">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=100&q=80" alt="Carla S." loading="lazy" class="w-12 h-12 rounded-full object-cover">
+          <span class="font-semibold text-rose-600">– Carla S.</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="relative py-20 sm:py-28">
+  <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1920&q=80" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 hero-overlay"></div>
+  <div class="relative max-w-6xl mx-auto px-5 grid lg:grid-cols-2 gap-10 items-center">
+    <div class="text-white fade-in">
+      <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold">Entre em Contato Conosco</h2>
+      <div class="w-20 h-1 bg-gold-400 mt-5 rounded-full"></div>
+      <p class="mt-6 text-lg text-white/90 leading-relaxed">Estamos de portas abertas para você! Para agendar seu horário ou tirar dúvidas, entre em contato:</p>
+      <a href="https://wa.me/5516994291921?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20no%20Studio%20Vaidosa." target="_blank" rel="noopener" class="inline-block mt-8 bg-white text-rose-600 hover:bg-gold-300 hover:text-ink font-semibold px-8 py-4 rounded-full shadow-xl transition transform hover:scale-105">Vem para o Studio Vaidosa!</a>
+    </div>
+    <div class="bg-white rounded-3xl shadow-2xl p-8 space-y-6 fade-in">
+      <div class="flex gap-4">
+        <div class="w-11 h-11 shrink-0 rounded-full bg-rose-100 flex items-center justify-center text-lg">📞</div>
+        <div>
+          <h3 class="font-semibold text-rose-600">Telefone</h3>
+          <a href="tel:+5516994291921" class="text-gray-700 hover:text-rose-600">(16) 99429-1921</a>
+        </div>
+      </div>
+      <div class="flex gap-4">
+        <div class="w-11 h-11 shrink-0 rounded-full bg-rose-100 flex items-center justify-center text-lg">📍</div>
+        <div>
+          <h3 class="font-semibold text-rose-600">Endereço</h3>
+          <p class="text-gray-700">R. Altino Arantes, 1170 - Sala 03, Jardim Sumaré, Ribeirão Preto - SP, 14025-030</p>
+        </div>
+      </div>
+      <div class="flex gap-4">
+        <div class="w-11 h-11 shrink-0 rounded-full bg-rose-100 flex items-center justify-center text-lg">🕘</div>
+        <div>
+          <h3 class="font-semibold text-rose-600">Horário de Funcionamento</h3>
+          <ul class="text-gray-700 space-y-1 mt-1">
+            <li>Quarta a Sexta: 9h às 18h</li>
+            <li>Sábado: 9h às 15h30</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-ink text-white/70 py-8 text-center text-sm">
+  <p class="font-display text-xl text-white">Studio <span class="text-gold-400">Vaidosa</span></p>
+  <p class="mt-2">Ribeirão Preto - SP • (16) 99429-1921</p>
+  <p class="mt-2">&copy; <span id="year"></span> Studio Vaidosa. Todos os direitos reservados.</p>
+</footer>
+
+<!-- WHATSAPP FLUTUANTE -->
+<a href="https://wa.me/5516994291921?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Studio%20Vaidosa." target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp" class="wa-pulse fixed bottom-5 right-5 z-50 w-16 h-16 rounded-full bg-[#25D366] hover:bg-[#1ebe5b] flex items-center justify-center shadow-2xl transition transform hover:scale-110">
+  <svg class="w-9 h-9 text-white" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.003 3C9.374 3 4 8.373 4 15c0 2.386.699 4.607 1.9 6.478L4 29l7.7-1.86A11.94 11.94 0 0 0 16.003 27C22.63 27 28 21.627 28 15S22.63 3 16.003 3zm0 21.8c-1.86 0-3.6-.5-5.1-1.37l-.37-.22-4.57 1.1 1.14-4.45-.24-.38A9.76 9.76 0 0 1 6.2 15c0-5.42 4.4-9.8 9.8-9.8 5.4 0 9.8 4.38 9.8 9.8s-4.4 9.8-9.8 9.8zm5.4-7.35c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.27.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+</a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.fade-in').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
